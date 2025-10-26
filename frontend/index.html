@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sheets</title>
+</head>
+<body>
+    <h1>AI Sheets</h1>
+
+    <h2>Configuration</h2>
+    <form id="config-form">
+        <label for="config-model-endpoint-url">Model Endpoint URL:</label><br>
+        <input type="text" id="config-model-endpoint-url" name="config-model-endpoint-url" style="width: 500px;"><br>
+        <label for="config-api-key">API Key:</label><br>
+        <input type="password" id="config-api-key" name="config-api-key" style="width: 500px;"><br>
+        <label for="config-model-name">Model Name:</label><br>
+        <input type="text" id="config-model-name" name="config-model-name" style="width: 500px;"><br>
+        <button type="button" id="save-config">Save</button>
+        <button type="button" id="load-config">Load</button>
+    </form>
+
+    <h2>File Upload</h2>
+    <form id="upload-form">
+        <input type="file" id="file-input" name="file">
+        <button type="submit">Upload</button>
+    </form>
+    <p id="upload-message"></p>
+
+    <h2>OpenAI API</h2>
+    <form id="openai-form">
+        <label for="model-endpoint-url">Model Endpoint URL:</label><br>
+        <input type="text" id="model-endpoint-url" name="model-endpoint-url" style="width: 500px;" readonly><br>
+        <label for="api-key">API Key:</label><br>
+        <input type="password" id="api-key" name="api-key" style="width: 500px;" readonly><br>
+        <label for="model-name">Model Name:</label><br>
+        <input type="text" id="model-name" name="model-name" style="width: 500px;" readonly><br>
+        <label for="prompt">Prompt:</label><br>
+        <textarea id="prompt" name="prompt" rows="4" cols="50"></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+    <h3>Response:</h3>
+    <pre id="openai-response"></pre>
+
+    <script src="app.js"></script>
+</body>
+</html>
